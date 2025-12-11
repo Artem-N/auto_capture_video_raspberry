@@ -1,0 +1,38 @@
+{
+    "video_capture": {
+        "device": "/dev/video0",
+        "width": 640,
+        "height": 480,
+        "framerate": 25,
+        "format": "auto",
+        "buffer_count": 2
+    },
+    "output": {
+        "directory": "/home/test/Desktop/thermal_recordings",
+        "filename_prefix": "thermal_capture",
+        "format": "mkv",
+        "encoder": "h264",
+        "bitrate": 4000000,
+        "max_file_duration_seconds": 600,
+        "create_directory_if_missing": true,
+        "min_free_space_mb": 500
+    },
+    "latency": {
+        "measure_interval_frames": 30,
+        "log_to_file": true,
+        "log_directory": "/home/test/Desktop/thermal_logs",
+        "show_overlay": false
+    },
+    "performance": {
+        "use_hardware_acceleration": false,
+        "drop_frames_on_delay": true,
+        "max_latency_ms": 50,
+        "queue_size": 2,
+        "leaky_queue": true
+    },
+    "logging": {
+        "level": "INFO",
+        "log_directory": "/home/test/Desktop/thermal_logs"
+    }
+}
+
